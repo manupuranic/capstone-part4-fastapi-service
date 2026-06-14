@@ -1,0 +1,19 @@
+# virtual environments
+.venv/
+venv/
+env/
+
+# python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# jupyter
+.ipynb_checkpoints/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
